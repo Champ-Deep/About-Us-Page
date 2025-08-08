@@ -1,0 +1,278 @@
+/* Lake B2B Theme - Professional Corporate Aesthetic */
+
+/* Theme-specific color overrides */
+.lake-b2b-theme {
+    --primary-color: #0891b2;
+    --primary-dark: #0e7490;
+    --primary-darker: #164e63;
+    --secondary-color: #0f766e;
+    --accent-color: #06b6d4;
+    --text-primary: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --bg-primary: #f8fafc;
+    --bg-secondary: #e2e8f0;
+}
+
+/* Typography adjustments for Lake B2B */
+.lake-b2b-theme {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.lake-b2b-theme h1,
+.lake-b2b-theme h2,
+.lake-b2b-theme h3,
+.lake-b2b-theme h4,
+.lake-b2b-theme h5,
+.lake-b2b-theme h6 {
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+}
+
+/* Navigation theme */
+.lake-b2b-theme .nav-brand .logo-text {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.lake-b2b-theme .nav-link:hover {
+    color: var(--primary-color);
+    background: rgba(8, 145, 178, 0.1);
+}
+
+.lake-b2b-theme .nav-switch {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+}
+
+/* Hero section theme */
+.lake-b2b-theme .hero-section {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #bae6fd 100%);
+}
+
+.lake-b2b-theme .hero-bg {
+    background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=1080&fit=crop') center/cover;
+    opacity: 0.08;
+}
+
+.lake-b2b-theme .stat-number {
+    color: var(--primary-color);
+    text-shadow: 0 2px 4px rgba(8, 145, 178, 0.2);
+}
+
+/* Button theme */
+.lake-b2b-theme .cta-button,
+.lake-b2b-theme .hero-cta,
+.lake-b2b-theme .submit-button {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(8, 145, 178, 0.25);
+}
+
+.lake-b2b-theme .cta-button:hover,
+.lake-b2b-theme .hero-cta:hover,
+.lake-b2b-theme .submit-button:hover {
+    box-shadow: 0 8px 25px rgba(8, 145, 178, 0.35);
+    transform: translateY(-3px);
+}
+
+/* Icon theme */
+.lake-b2b-theme .value-icon,
+.lake-b2b-theme .culture-icon {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(8, 145, 178, 0.2);
+}
+
+/* Timeline theme */
+.lake-b2b-theme .timeline::before {
+    background: linear-gradient(to bottom, var(--primary-color), var(--primary-dark));
+}
+
+.lake-b2b-theme .timeline-year {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(8, 145, 178, 0.2);
+}
+
+/* Cards and sections theme */
+.lake-b2b-theme .value-card:hover,
+.lake-b2b-theme .team-card:hover,
+.lake-b2b-theme .culture-card:hover {
+    box-shadow: 0 12px 40px rgba(8, 145, 178, 0.15);
+}
+
+/* Team section theme */
+.lake-b2b-theme .team-role {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.lake-b2b-theme .team-social a:hover {
+    color: var(--primary-color);
+}
+
+/* Events section theme */
+.lake-b2b-theme .event-card {
+    border-left: 4px solid var(--primary-color);
+}
+
+.lake-b2b-theme .event-date {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+}
+
+.lake-b2b-theme .tag {
+    background: rgba(8, 145, 178, 0.1);
+    color: var(--primary-dark);
+    border: 1px solid rgba(8, 145, 178, 0.2);
+}
+
+/* Achievement section theme */
+.lake-b2b-theme .achievement-item i {
+    color: var(--primary-color);
+}
+
+/* Contact section theme */
+.lake-b2b-theme .location-card i {
+    color: var(--primary-color);
+}
+
+.lake-b2b-theme .social-link:hover {
+    color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(8, 145, 178, 0.15);
+}
+
+.lake-b2b-theme .form-group input:focus,
+.lake-b2b-theme .form-group select:focus,
+.lake-b2b-theme .form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.1);
+}
+
+/* Professional styling enhancements */
+.lake-b2b-theme .section-title {
+    position: relative;
+}
+
+.lake-b2b-theme .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+    border-radius: 2px;
+}
+
+/* Professional color gradients */
+.lake-b2b-theme .hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at top right, rgba(8, 145, 178, 0.05) 0%, transparent 50%);
+    z-index: 0;
+}
+
+/* Testimonial theme */
+.lake-b2b-theme .testimonial-item cite {
+    color: var(--primary-color);
+}
+
+/* Gallery overlay theme */
+.lake-b2b-theme .gallery-overlay {
+    background: linear-gradient(transparent, rgba(8, 145, 178, 0.9));
+}
+
+/* Professional box shadows */
+.lake-b2b-theme .value-card,
+.lake-b2b-theme .team-card,
+.lake-b2b-theme .culture-card,
+.lake-b2b-theme .event-card,
+.lake-b2b-theme .contact-form-wrapper,
+.lake-b2b-theme .location-card {
+    box-shadow: 0 4px 20px rgba(8, 145, 178, 0.08);
+    border: 1px solid rgba(8, 145, 178, 0.05);
+}
+
+/* Professional animations */
+.lake-b2b-theme .value-card:hover .value-icon,
+.lake-b2b-theme .culture-card:hover .culture-icon {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Enhanced focus states for accessibility */
+.lake-b2b-theme a:focus,
+.lake-b2b-theme button:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Professional spacing adjustments */
+.lake-b2b-theme .story-section,
+.lake-b2b-theme .culture-section,
+.lake-b2b-theme .contact-section {
+    background: var(--bg-primary);
+}
+
+.lake-b2b-theme .team-section,
+.lake-b2b-theme .events-section {
+    background: white;
+}
+
+/* Professional typography hierarchy */
+.lake-b2b-theme .hero-title {
+    background: linear-gradient(135deg, var(--text-primary), var(--primary-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.lake-b2b-theme .section-subtitle {
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+/* Professional card styling */
+.lake-b2b-theme .testimonial-section {
+    background: rgba(8, 145, 178, 0.03);
+    border: 1px solid rgba(8, 145, 178, 0.1);
+}
+
+.lake-b2b-theme .achievements {
+    background: rgba(8, 145, 178, 0.03);
+    border: 1px solid rgba(8, 145, 178, 0.1);
+}
+
+/* Mobile responsiveness for Lake B2B theme */
+@media (max-width: 768px) {
+    .lake-b2b-theme .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .lake-b2b-theme .section-title::after {
+        width: 40px;
+        height: 2px;
+    }
+}
+
+/* High contrast support for Lake B2B */
+@media (prefers-contrast: high) {
+    .lake-b2b-theme {
+        --primary-color: #0c4a6e;
+        --primary-dark: #075985;
+    }
+    
+    .lake-b2b-theme .hero-section {
+        background: white;
+    }
+    
+    .lake-b2b-theme .value-card,
+    .lake-b2b-theme .team-card,
+    .lake-b2b-theme .culture-card,
+    .lake-b2b-theme .event-card {
+        border: 2px solid var(--primary-color);
+    }
+}

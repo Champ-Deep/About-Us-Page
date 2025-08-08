@@ -1,0 +1,570 @@
+/* Champions Group Theme - Dynamic Energetic Design */
+
+/* Theme-specific color overrides */
+.champions-group-theme {
+    --primary-color: #ea580c;
+    --primary-dark: #dc2626;
+    --primary-darker: #b91c1c;
+    --secondary-color: #f97316;
+    --accent-color: #fb923c;
+    --text-primary: #1c1917;
+    --text-secondary: #44403c;
+    --text-muted: #78716c;
+    --bg-primary: #fef7f0;
+    --bg-secondary: #fed7aa;
+}
+
+/* Typography adjustments for Champions Group */
+.champions-group-theme {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.champions-group-theme h1,
+.champions-group-theme h2,
+.champions-group-theme h3,
+.champions-group-theme h4,
+.champions-group-theme h5,
+.champions-group-theme h6 {
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+/* Navigation theme */
+.champions-group-theme .nav-brand .logo-text {
+    color: var(--primary-color);
+    font-weight: 800;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.champions-group-theme .nav-link:hover {
+    color: var(--primary-color);
+    background: rgba(234, 88, 12, 0.1);
+    transform: translateY(-1px);
+}
+
+.champions-group-theme .nav-switch {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+}
+
+.champions-group-theme .nav-switch:hover {
+    box-shadow: 0 6px 20px rgba(234, 88, 12, 0.4);
+}
+
+/* Hero section theme */
+.champions-group-theme .hero-section {
+    background: linear-gradient(135deg, #fff7ed 0%, #fed7aa 50%, #fb923c 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(234, 88, 12, 0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+    z-index: 0;
+}
+
+.champions-group-theme .hero-bg {
+    background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1920&h=1080&fit=crop') center/cover;
+    opacity: 0.1;
+}
+
+.champions-group-theme .stat-number {
+    color: var(--primary-color);
+    text-shadow: 0 2px 4px rgba(234, 88, 12, 0.3);
+    font-weight: 800;
+}
+
+.champions-group-theme .hero-title {
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--text-primary), var(--primary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+}
+
+/* Button theme */
+.champions-group-theme .cta-button,
+.champions-group-theme .hero-cta,
+.champions-group-theme .submit-button {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+    font-weight: 700;
+    transform: perspective(1px) translateZ(0);
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .cta-button::before,
+.champions-group-theme .hero-cta::before,
+.champions-group-theme .submit-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.champions-group-theme .cta-button:hover::before,
+.champions-group-theme .hero-cta:hover::before,
+.champions-group-theme .submit-button:hover::before {
+    left: 100%;
+}
+
+.champions-group-theme .cta-button:hover,
+.champions-group-theme .hero-cta:hover,
+.champions-group-theme .submit-button:hover {
+    box-shadow: 0 8px 25px rgba(234, 88, 12, 0.4);
+    transform: translateY(-3px) scale(1.02);
+}
+
+/* Icon theme */
+.champions-group-theme .value-icon,
+.champions-group-theme .culture-icon {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .value-icon::before,
+.champions-group-theme .culture-icon::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: spin 3s linear infinite;
+}
+
+/* Timeline theme */
+.champions-group-theme .timeline::before {
+    background: linear-gradient(to bottom, var(--primary-color), var(--primary-dark));
+    width: 3px;
+    box-shadow: 0 0 10px rgba(234, 88, 12, 0.3);
+}
+
+.champions-group-theme .timeline-year {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+    font-weight: 700;
+    position: relative;
+}
+
+.champions-group-theme .timeline-year::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 120%;
+    border: 2px solid var(--primary-color);
+    border-radius: inherit;
+    opacity: 0.3;
+    animation: pulse 2s infinite;
+}
+
+/* Cards and sections theme */
+.champions-group-theme .value-card:hover,
+.champions-group-theme .team-card:hover,
+.champions-group-theme .culture-card:hover {
+    box-shadow: 0 12px 40px rgba(234, 88, 12, 0.2);
+    transform: translateY(-8px) scale(1.02);
+}
+
+.champions-group-theme .value-card,
+.champions-group-theme .culture-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .value-card::before,
+.champions-group-theme .culture-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(234, 88, 12, 0.05), transparent);
+    transition: left 0.6s;
+}
+
+.champions-group-theme .value-card:hover::before,
+.champions-group-theme .culture-card:hover::before {
+    left: 100%;
+}
+
+/* Team section theme */
+.champions-group-theme .team-role {
+    color: var(--primary-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.champions-group-theme .team-social a:hover {
+    color: var(--primary-color);
+    transform: translateY(-2px) scale(1.1);
+}
+
+.champions-group-theme .team-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .team-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.champions-group-theme .team-card:hover::after {
+    transform: scaleX(1);
+}
+
+/* Events section theme */
+.champions-group-theme .event-card {
+    border-left: 4px solid var(--primary-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .event-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent 49%, rgba(234, 88, 12, 0.02) 50%, transparent 51%);
+}
+
+.champions-group-theme .event-date {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    position: relative;
+    font-weight: 700;
+}
+
+.champions-group-theme .event-date::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.3);
+    animation: shimmer 2s infinite;
+}
+
+.champions-group-theme .tag {
+    background: linear-gradient(135deg, rgba(234, 88, 12, 0.1), rgba(220, 38, 38, 0.1));
+    color: var(--primary-dark);
+    border: 1px solid rgba(234, 88, 12, 0.3);
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+}
+
+.champions-group-theme .tag::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.champions-group-theme .event-card:hover .tag::before {
+    left: 100%;
+}
+
+/* Achievement section theme */
+.champions-group-theme .achievement-item i {
+    color: var(--primary-color);
+    text-shadow: 0 2px 4px rgba(234, 88, 12, 0.3);
+    animation: bounce 2s infinite;
+}
+
+.champions-group-theme .achievement-number {
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--text-primary), var(--primary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Contact section theme */
+.champions-group-theme .location-card i {
+    color: var(--primary-color);
+}
+
+.champions-group-theme .social-link:hover {
+    color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.2);
+    transform: translateY(-2px) scale(1.05);
+}
+
+.champions-group-theme .form-group input:focus,
+.champions-group-theme .form-group select:focus,
+.champions-group-theme .form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
+}
+
+/* Dynamic styling enhancements */
+.champions-group-theme .section-title {
+    position: relative;
+    font-weight: 800;
+}
+
+.champions-group-theme .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+    border-radius: 2px;
+    box-shadow: 0 2px 8px rgba(234, 88, 12, 0.3);
+}
+
+.champions-group-theme .section-title::before {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 8px;
+    background: rgba(234, 88, 12, 0.1);
+    border-radius: 4px;
+    z-index: -1;
+}
+
+/* Dynamic color gradients */
+.champions-group-theme .hero-content::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to top, rgba(234, 88, 12, 0.1), transparent);
+    z-index: 1;
+}
+
+/* Testimonial theme */
+.champions-group-theme .testimonial-item cite {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.champions-group-theme .testimonial-section {
+    background: linear-gradient(135deg, rgba(234, 88, 12, 0.05), rgba(220, 38, 38, 0.05));
+    border: 1px solid rgba(234, 88, 12, 0.1);
+    position: relative;
+}
+
+.champions-group-theme .testimonial-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+}
+
+/* Gallery overlay theme */
+.champions-group-theme .gallery-overlay {
+    background: linear-gradient(transparent, rgba(234, 88, 12, 0.9));
+}
+
+/* Dynamic box shadows */
+.champions-group-theme .value-card,
+.champions-group-theme .team-card,
+.champions-group-theme .culture-card,
+.champions-group-theme .event-card,
+.champions-group-theme .contact-form-wrapper,
+.champions-group-theme .location-card {
+    box-shadow: 0 4px 20px rgba(234, 88, 12, 0.1);
+    border: 1px solid rgba(234, 88, 12, 0.08);
+}
+
+/* Dynamic animations */
+.champions-group-theme .value-card:hover .value-icon,
+.champions-group-theme .culture-card:hover .culture-icon {
+    transform: scale(1.1) rotate(5deg);
+    transition: transform 0.3s ease;
+}
+
+/* Enhanced focus states for accessibility */
+.champions-group-theme a:focus,
+.champions-group-theme button:focus {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Dynamic spacing adjustments */
+.champions-group-theme .story-section,
+.champions-group-theme .culture-section,
+.champions-group-theme .contact-section {
+    background: var(--bg-primary);
+}
+
+.champions-group-theme .team-section,
+.champions-group-theme .events-section {
+    background: white;
+    position: relative;
+}
+
+.champions-group-theme .team-section::before,
+.champions-group-theme .events-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+}
+
+/* Dynamic achievements styling */
+.champions-group-theme .achievements {
+    background: linear-gradient(135deg, rgba(234, 88, 12, 0.05), rgba(220, 38, 38, 0.05));
+    border: 1px solid rgba(234, 88, 12, 0.1);
+    position: relative;
+}
+
+.champions-group-theme .achievements::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+}
+
+/* Keyframe animations */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 0.1;
+    }
+}
+
+@keyframes shimmer {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Mobile responsiveness for Champions Group theme */
+@media (max-width: 768px) {
+    .champions-group-theme .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .champions-group-theme .section-title::after {
+        width: 50px;
+        height: 3px;
+    }
+    
+    .champions-group-theme .section-title::before {
+        width: 70px;
+        height: 6px;
+    }
+}
+
+/* High contrast support for Champions Group */
+@media (prefers-contrast: high) {
+    .champions-group-theme {
+        --primary-color: #c2410c;
+        --primary-dark: #b91c1c;
+    }
+    
+    .champions-group-theme .hero-section {
+        background: white;
+    }
+    
+    .champions-group-theme .value-card,
+    .champions-group-theme .team-card,
+    .champions-group-theme .culture-card,
+    .champions-group-theme .event-card {
+        border: 2px solid var(--primary-color);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .champions-group-theme .hero-section::before,
+    .champions-group-theme .value-icon::before,
+    .champions-group-theme .culture-icon::before,
+    .champions-group-theme .timeline-year::before,
+    .champions-group-theme .achievement-item i {
+        animation: none;
+    }
+}
